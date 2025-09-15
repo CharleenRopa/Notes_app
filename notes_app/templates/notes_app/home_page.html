@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% load static %}
+{% block title %} Notes {% endblock%}
+
+{% block content %}
+<h1>Your Notes</h1>
+<form method="get">
+    <input type="text" name="q" placeholder="Search notes..." value="{{ query }}">
+    <button type="submit">Search</button>
+</form>
+
+<ul>
+    {% for note in notes %}    
+       <li> 
+            <strong>{{ note.notes_title}}</strong> 
+            <a href = "{% url 'notes_app:edit_notes' notes.id %} ">Edit</a>
+            <a href = "{% url 'notes_app:notes_delete' notes.id %}">Delete</a>
+        </li>
+    {% empty %}
+        <li>Notes unavailable</li>
+    {% endfor %}
+   
+</ul>
+{% endblock %}

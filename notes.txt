@@ -1,0 +1,23 @@
+pages
+    home page
+    add note page
+    delete note
+    search
+
+
+Functionalities 
+
+home page 
+    lists all notes 
+        -delete
+        -edit
+        search function
+    labels to other pages
+        add note 
+        delete note 
+
+Add note page
+    - save button
+
+delete note 
+    - confirm delete

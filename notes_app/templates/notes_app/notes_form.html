@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% load static %}
+{% block title %} Create Notes {% endblock%}
+
+{% block content %}
+<h1>Create Notes</h1>
+<form method="POST">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type = "submit">Save</button>
+    <a href = "{% url 'notes_app:homepage' %}"></a>
+</form>
+{% endblock %}
+
+
